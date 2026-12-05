@@ -3,6 +3,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@900&family=Cinzel:wght@700&family=Inter:wght@500;600&display=swap">
 <style>
 html,body{margin:0;height:100%;background:#0B0A09;overflow:hidden}
+/* secours si le diaporama ne passe pas : la 1re image en fond fixe */
+body{background:#0B0A09 url(fond1.jpg) no-repeat center center;-webkit-background-size:cover;background-size:cover}
 #scene{width:1920px;height:1080px;position:absolute;left:50%;top:50%;transform-origin:0 0;font-family:Inter,sans-serif;color:#EDE5D2;background:transparent}
 #bar{width:0%;height:100%;background:linear-gradient(90deg,#8a6a2a,#E3C77A);transition:width .4s}
 #astuce{transition:opacity .6s}
